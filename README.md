@@ -25,6 +25,27 @@ In the output, you'll find options to open the app in a
 
 You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
 
+## Environment configuration
+
+Set the following environment variables so Kendo UI works without watermarks and with company theme:
+
+- `EXPO_PUBLIC_KENDO_LICENSE`: URL to your Kendo UI license script. If not set, Kendo UI components may render with a watermark.
+- `EXPO_PUBLIC_KENDO_THEME`: URL to the Kendo theme CSS to apply your company theme. If not set, the company theme will not be loaded (the default theme will be used).
+
+Example `.env` file at the project root:
+
+```bash
+# Kendo UI license script URL
+EXPO_PUBLIC_KENDO_LICENSE=https://your.cdn.example.com/kendo/license.js
+
+# Company Kendo theme CSS
+EXPO_PUBLIC_KENDO_THEME=https://your.cdn.example.com/kendo/themes/company-theme.css
+```
+
+Notes:
+- Expo only exposes variables prefixed with `EXPO_PUBLIC_` to the app bundle.
+- After changing `.env`, restart the dev server for changes to take effect.
+
 ## Get a fresh project
 
 When you're ready, run:
