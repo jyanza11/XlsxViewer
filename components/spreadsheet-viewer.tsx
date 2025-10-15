@@ -1,3 +1,4 @@
+import { kendoLicenseUrl, themeUrl } from "@/constants/kendo";
 import React, {
   forwardRef,
   useCallback,
@@ -54,12 +55,6 @@ const fetchFileAsBase64 = async (url: string): Promise<string> => {
     );
   }
 };
-
-const themeUrl =
-  process.env.EXPO_PUBLIC_KENDO_THEME ||
-  "https://kendo.cdn.telerik.com/themes/12.0.1/default/default-main.css";
-
-const kendoLicenseUrl = process.env.EXPO_PUBLIC_KENDO_LICENSE || "";
 
 const HTML = `
 <!DOCTYPE html>
@@ -434,7 +429,6 @@ const SpreadsheetViewerNative = forwardRef<
     onReady,
     onError,
     onLog,
-    showExportPdfButton = true,
   } = props;
 
   const webViewRef = useRef<WebView>(null);

@@ -82,7 +82,6 @@ export default function HomeScreen() {
             ref={spreadsheetRef}
             base64={fileBase64}
             // fileUrl="https://mobile.logiztikalliance.com:5004/app/api/PreAlertas/Download/DEM024842479/weight_report_per_box_summary_023_7555_25092025_041331.xlsx"
-            showExportPdfButton={false}
             onError={handleError}
             onLog={handleLog}
             onReady={handleReady}
